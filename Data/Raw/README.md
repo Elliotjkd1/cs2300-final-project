@@ -1,19 +1,7 @@
-# Dataset documentation 
-Main sources: 7 & 2 <br>
-Validation: 3 <br>
-Optional: 4 - 6 <br>
+# Raw data
 
-## List of Raw Data Sets: 
-1) https://www.prosportstransactions.com/basketball/Search/Search.php 
-2) https://github.com/swar/nba_api
-3) https://github.com/mxufc29/nbainjuries/
-4) https://www.kaggle.com/datasets/loganlauton/nba-injury-stats-1951-2023
-5) https://github.com/tylerferguson/NBAinjuries
-6) https://www.basketball-reference.com/leagues/NBA_2012.html
-7) https://www.kaggle.com/datasets/ghopkins/nba-injuries-2010-2018 
-
-## Local raw files
-
-- `injuries_2010-2020.csv`: Injury transaction data used to identify ankle-sprain reports.
-- `nba_player_games_2019_20.csv`: NBA player game logs downloaded through `nba_api`.
-- `nba_team_games_2019_20.csv`: NBA team game logs downloaded through `nba_api`.
+- `injuries_2010-2020.csv` contains the injury transactions used by the exploration and cleaning notebooks. [Kaggle dataset](https://www.kaggle.com/datasets/ghopkins/nba-injuries-2010-2018)
+- `nba_league_averages.csv` supplies league pace and three-point attempts. [Basketball Reference](https://www.basketball-reference.com/leagues/NBA_stats_per_game.html)
+- `nba_player_games_2019_20.csv` and `nba_team_games_2019_20.csv` are the game logs saved by the injury validation pilot in the exploration notebook. [nba_api](https://github.com/swar/nba_api)
+- `nba_team_speed_distance_2013_2020.csv` contains team tracking data from 2013-14 through 2020-21 for the distance chart. [NBA Teams Speed & Distance](https://www.nba.com/stats/teams/speed-distance)
+- `nba_injury_reports/` is the local PDF cache used to build the official injury counts. Git ignores this folder. [NBA Injury Report](https://www.nba.com/players/injury-report)

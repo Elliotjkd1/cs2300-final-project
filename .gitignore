@@ -4,3 +4,5 @@ __pycache__/
 .env
 .DS_Store
 Thumbs.db
+Data/Raw/nba_injury_reports/
+.data-archive/
